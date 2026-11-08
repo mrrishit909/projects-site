@@ -1,0 +1,88 @@
+{
+  "synthetic": true,
+  "project": "BillingLens",
+  "sha": "2e5ac48fa90e8ab79469e37259dd635f2968acec",
+  "note": "Counts copied from the run logs. The three runs are marked failed only because the final artifact upload step hit the Actions storage quota; every test step passed.",
+  "verify_full_run": 42414091314,
+  "verify_full": {
+    "reference_calc": {
+      "pass": 46,
+      "fail": 0
+    },
+    "manifest_sql": {
+      "ids": 56,
+      "pass": 55,
+      "partial": 1,
+      "defer": 0,
+      "fail": 0,
+      "partial_ids": [
+        "BL-B23"
+      ]
+    },
+    "manifest_race": {
+      "ids": 6,
+      "pass": 6,
+      "partial": 0,
+      "defer": 0,
+      "fail": 0
+    },
+    "manifest_api": {
+      "ids": 52,
+      "pass": 45,
+      "partial": 7,
+      "defer": 0,
+      "fail": 0,
+      "partial_ids": [
+        "BL-B03",
+        "BL-B04",
+        "BL-B07.edge",
+        "BL-B14",
+        "BL-B16",
+        "BL-B22",
+        "BL-B23"
+      ]
+    },
+    "manifest_calc": {
+      "ids": 46,
+      "pass": 46
+    },
+    "manifest_web_ids": 41,
+    "api_pytest_passed": 77,
+    "smoke_pass_lines": 8
+  },
+  "web_run": 42414089373,
+  "web": {
+    "vitest_tests": 60,
+    "test_files": 3,
+    "engine": 45,
+    "model": 10,
+    "golden": 5,
+    "build_modules": 31,
+    "js_kb": 264.52,
+    "js_gzip_kb": 81.84,
+    "css_kb": 14.13,
+    "css_gzip_kb": 3.94
+  },
+  "e2e_run": 42414093214,
+  "e2e": {
+    "playwright_passed": 79,
+    "journey_steps_passed": 6,
+    "axe_core": "4.14.0",
+    "playwright": "1.64.1",
+    "lighthouse": "13.5.0",
+    "specs": {
+      "a11y": 16,
+      "cls": 4,
+      "functional": 14,
+      "guard": 1,
+      "layout": 14,
+      "motion": 10,
+      "pageerror": 3,
+      "render-text": 4,
+      "responsive": 1,
+      "states": 12
+    }
+  },
+  "capture_run": 42414095555,
+  "contact_sheet_run": 42414545004
+}

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BillingLens: Source</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b;background:#fff}table{border-collapse:collapse;width:100%}th,td{border:1px solid #888;padding:.35rem .5rem;text-align:left;vertical-align:top}code,pre{font:14px ui-monospace,monospace}pre{overflow:auto;border:1px solid #888;padding:.6rem}a{color:#0b4ea2}</style></head><body><p><a href="../../">Back to the BillingLens demo</a> | <a href="../ci-run/">CI run</a> | <a href="../golden/">Golden outputs</a> | <a href="../workbook/">Workbook</a> | <a href="../source/">Source</a></p><h1>BillingLens: Source</h1>
+<p>The source repository is private and is not linked from this site. What this release candidate is:</p>
+<ul><li>Project: BillingLens, release candidate commit <code>c1b123803756a6acb100a1753ab9baaaea710de8</code>, synthetic data throughout.</li>
+<li>Layout: PostgreSQL schema and guarded functions, a FastAPI service, an independent stdlib-only Python reference, and this TypeScript and React page,
+which computes every figure in the browser from a bundled fixture.</li>
+<li>No database or API is hosted. The SQL and API layers are verified on CI runners only.</li>
+<li>Verification: the runs on the <a href="../ci-run/">CI run</a> page and the <a href="../golden/">golden outputs</a> (comparable by SHA-256).</li></ul>
+<p>The source can be shared on request.</p><p>All data is synthetic. Release candidate commit <code>c1b123803756a6acb100a1753ab9baaaea710de8</code>; the CI runs executed on commit <code>2e5ac48fa90e8ab79469e37259dd635f2968acec</code>.</p></body></html>

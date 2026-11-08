@@ -1,0 +1,3421 @@
+{
+ "label": "Synthetic events, no processor connected, no money moved, recognized revenue not computed",
+ "loaded_at": {
+  "DS-1": "2026-02-01T00:00:00Z",
+  "DS-2": "2026-02-12T00:00:00Z",
+  "DS-3": "2026-02-14T00:00:00Z",
+  "DS-4": "2026-03-01T00:00:00Z",
+  "DS-5": "2026-09-01T00:00:00.000005Z",
+  "DS-6": "2026-09-30T00:00:00Z"
+ },
+ "loader_violations": [],
+ "payouts": {
+  "PO-1": 87000,
+  "PO-2": 146500
+ },
+ "views": {
+  "2026-02-01T00:00:00Z|2026-02-12T00:00:00Z": {
+   "as_of": "2026-02-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 100000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 0,
+     "open": 16000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 0,
+     "open": 120000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 0,
+     "size": 1
+    }
+   },
+   "credit_notes": 0,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": null
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": null
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": null
+    }
+   },
+   "known_at": "2026-02-12T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      0,
+      4
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     64333,
+     4
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 139000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 139500,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 136000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 136500,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-02-01T00:00:00Z|2026-02-14T00:00:00Z": {
+   "as_of": "2026-02-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 100000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 0,
+     "open": 16000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 0,
+     "open": 120000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 0,
+     "size": 1
+    }
+   },
+   "credit_notes": 0,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": null
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": null
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": null
+    }
+   },
+   "known_at": "2026-02-14T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      0,
+      4
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     64333,
+     4
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 146000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 144500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-02-01T00:00:00Z|2026-09-01T00:00:00.000002Z": {
+   "as_of": "2026-02-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 100000,
+     "exception_ids": [
+      "EX-1"
+     ],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 16000,
+     "exception_ids": [
+      "EX-3"
+     ],
+     "invoiced": 16000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 10000,
+     "exception_ids": [
+      "EX-4"
+     ],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 0,
+     "open": 120000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 0,
+     "size": 1
+    }
+   },
+   "credit_notes": 0,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": "approved"
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": "approved"
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": "explained"
+    }
+   },
+   "known_at": "2026-09-01T00:00:00.000002Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      0,
+      4
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ],
+      [
+       "proration_credit",
+       "2026-01-05T00:00:00Z",
+       -118667
+      ],
+      [
+       "proration_debit",
+       "2026-01-05T00:00:00Z",
+       98889
+      ]
+     ],
+     "match": [
+      1,
+      2,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     62666,
+     8
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 156000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 3000,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 150500,
+     "refunds": 2000,
+     "reserve_holds": 1000,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-02-01T00:00:00Z|2026-10-01T00:00:00Z": {
+   "as_of": "2026-02-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 100000,
+     "exception_ids": [
+      "EX-1"
+     ],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 16000,
+     "exception_ids": [
+      "EX-3"
+     ],
+     "invoiced": 16000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 10000,
+     "exception_ids": [
+      "EX-4"
+     ],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 0,
+     "open": 120000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 0,
+     "size": 1
+    }
+   },
+   "credit_notes": 0,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": "approved"
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": "open"
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": "approved"
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": "open"
+    }
+   },
+   "known_at": "2026-10-01T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      0,
+      4
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ],
+      [
+       "proration_credit",
+       "2026-01-05T00:00:00Z",
+       -118667
+      ],
+      [
+       "proration_debit",
+       "2026-01-05T00:00:00Z",
+       98889
+      ]
+     ],
+     "match": [
+      1,
+      2,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [
+    "CH-L"
+   ],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     62666,
+     8
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 256000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 3000,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 250500,
+     "refunds": 2000,
+     "reserve_holds": 1000,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-03-01T00:00:00Z|2026-02-12T00:00:00Z": {
+   "as_of": "2026-03-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 100000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 16000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 16000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 120000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 120000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-12": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-5": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID",
+    "CH-E": "CURRENCY_MISMATCH"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 1
+    },
+    "2026-02": {
+     "mature": false,
+     "rate": null,
+     "recovered": 0,
+     "size": 2
+    }
+   },
+   "credit_notes": 2000,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": null
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": null
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": null
+    }
+   },
+   "known_at": "2026-02-12T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      1,
+      5
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     64333,
+     4
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED",
+    "RF-2": "ORPHAN"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 139000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 139500,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 136000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 136500,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-03-01T00:00:00Z|2026-02-14T00:00:00Z": {
+   "as_of": "2026-03-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 100000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 16000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 16000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 8000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 2000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 120000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 120000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-12": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-5": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID",
+    "CH-7": "MATCHED_BY_ID",
+    "CH-E": "CURRENCY_MISMATCH"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 1
+    },
+    "2026-02": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 2
+    }
+   },
+   "credit_notes": 2000,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": null
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": null
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": null
+    }
+   },
+   "known_at": "2026-02-14T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      1,
+      5
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     64333,
+     4
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-3": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     10000,
+     0,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED",
+    "RF-2": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 146000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 144500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-03-01T00:00:00Z|2026-09-01T00:00:00.000002Z": {
+   "as_of": "2026-03-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 100000,
+     "exception_ids": [
+      "EX-1"
+     ],
+     "invoiced": 100000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 16000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 16000,
+     "refunded": 0,
+     "resolved_after_exception": 16000,
+     "resolved_ids": [
+      "EX-3"
+     ],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 10000,
+     "exception_ids": [
+      "EX-4"
+     ],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 8000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 2000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-4": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 1400,
+     "net_paid": 0,
+     "open": 1400,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 120000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 120000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-8": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 2900,
+     "net_paid": 0,
+     "open": 2900,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-12": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-5": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID",
+    "CH-7": "MATCHED_BY_ID",
+    "CH-E": "CURRENCY_MISMATCH",
+    "CH-L": "MATCHED_BY_LINK"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 1
+    },
+    "2026-02": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 2
+    }
+   },
+   "credit_notes": 2000,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": "approved"
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": null
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": "approved"
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": "explained"
+    }
+   },
+   "known_at": "2026-09-01T00:00:00.000002Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      1,
+      5
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-02-24T00:00:00Z",
+       -2333
+      ],
+      [
+       "proration_debit",
+       "2026-02-24T00:00:00Z",
+       3733
+      ]
+     ],
+     "match": [
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-02-16T12:00:00Z",
+       -4833
+      ],
+      [
+       "proration_debit",
+       "2026-02-16T12:00:00Z",
+       7733
+      ],
+      [
+       "proration_credit",
+       "2026-02-21T00:00:00Z",
+       -5333
+      ]
+     ],
+     "match": [
+      3,
+      1,
+      0,
+      3
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ],
+      [
+       "proration_credit",
+       "2026-01-05T00:00:00Z",
+       -118667
+      ],
+      [
+       "proration_debit",
+       "2026-01-05T00:00:00Z",
+       98889
+      ]
+     ],
+     "match": [
+      1,
+      2,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     58666,
+     8
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED",
+    "RF-2": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 156000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 3000,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 150500,
+     "refunds": 2000,
+     "reserve_holds": 1000,
+     "reserve_releases": 0
+    }
+   }
+  },
+  "2026-03-01T00:00:00Z|2026-10-01T00:00:00Z": {
+   "as_of": "2026-03-01T00:00:00Z",
+   "bridges": {
+    "INV-1": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-10": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 100000,
+     "net_paid": 100000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 100000,
+     "refunded": 0,
+     "resolved_after_exception": 100000,
+     "resolved_ids": [
+      "EX-1"
+     ],
+     "written_off": 0
+    },
+    "INV-12": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 16000,
+     "net_paid": 16000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 16000,
+     "refunded": 0,
+     "resolved_after_exception": 16000,
+     "resolved_ids": [
+      "EX-3"
+     ],
+     "written_off": 0
+    },
+    "INV-13": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 10000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-14": {
+     "excepted": 10000,
+     "exception_ids": [
+      "EX-4"
+     ],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-2": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 3000,
+     "net_paid": 3000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 3000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-3": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 8000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 10000,
+     "refunded": 2000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-4": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 1400,
+     "net_paid": 0,
+     "open": 1400,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-5": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 120000,
+     "net_paid": 120000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 120000,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-6": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 90000,
+     "net_paid": 80000,
+     "open": 0,
+     "overpaid": 0,
+     "paid": 90000,
+     "refunded": 10000,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-7": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 10000,
+     "net_paid": 0,
+     "open": 10000,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    },
+    "INV-8": {
+     "excepted": 0,
+     "exception_ids": [],
+     "invoiced": 2900,
+     "net_paid": 0,
+     "open": 2900,
+     "overpaid": 0,
+     "paid": 0,
+     "refunded": 0,
+     "resolved_after_exception": 0,
+     "resolved_ids": [],
+     "written_off": 0
+    }
+   },
+   "charges": {
+    "CH-1": "MATCHED_BY_ID",
+    "CH-10": "MATCHED_BY_ID",
+    "CH-12": "MATCHED_BY_ID",
+    "CH-2": "MATCHED_BY_ID",
+    "CH-5": "MATCHED_BY_ID",
+    "CH-6": "MATCHED_BY_ID",
+    "CH-7": "MATCHED_BY_ID",
+    "CH-E": "CURRENCY_MISMATCH",
+    "CH-L": "MATCHED_BY_ID"
+   },
+   "cohorts": {
+    "2026-01": {
+     "mature": false,
+     "rate": null,
+     "recovered": 1,
+     "size": 1
+    },
+    "2026-02": {
+     "mature": false,
+     "rate": null,
+     "recovered": 2,
+     "size": 2
+    }
+   },
+   "credit_notes": 2000,
+   "exceptions": {
+    "EX-1": {
+     "route_amount": 100000,
+     "state": "approved"
+    },
+    "EX-2": {
+     "route_amount": 5000,
+     "state": "open"
+    },
+    "EX-3": {
+     "route_amount": 16000,
+     "state": "approved"
+    },
+    "EX-4": {
+     "route_amount": 10000,
+     "state": "open"
+    }
+   },
+   "known_at": "2026-10-01T00:00:00Z",
+   "lines": {
+    "S-1": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-01-16T00:00:00Z",
+       -5000
+      ],
+      [
+       "proration_debit",
+       "2026-01-16T00:00:00Z",
+       8000
+      ],
+      [
+       "period",
+       "2026-01-31T00:00:00Z",
+       16000
+      ]
+     ],
+     "match": [
+      4,
+      0,
+      1,
+      5
+     ]
+    },
+    "S-2": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-02-24T00:00:00Z",
+       -2333
+      ],
+      [
+       "proration_debit",
+       "2026-02-24T00:00:00Z",
+       3733
+      ]
+     ],
+     "match": [
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    "S-3": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ],
+      [
+       "proration_credit",
+       "2026-02-16T12:00:00Z",
+       -4833
+      ],
+      [
+       "proration_debit",
+       "2026-02-16T12:00:00Z",
+       7733
+      ],
+      [
+       "proration_credit",
+       "2026-02-21T00:00:00Z",
+       -5333
+      ]
+     ],
+     "match": [
+      3,
+      1,
+      0,
+      3
+     ]
+    },
+    "S-4": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       100000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "S-5": {
+     "expected": [
+      [
+       "period",
+       "2026-01-01T00:00:00Z",
+       120000
+      ],
+      [
+       "proration_credit",
+       "2026-01-05T00:00:00Z",
+       -118667
+      ],
+      [
+       "proration_debit",
+       "2026-01-05T00:00:00Z",
+       98889
+      ]
+     ],
+     "match": [
+      1,
+      2,
+      0,
+      1
+     ]
+    },
+    "S-6": {
+     "expected": [
+      [
+       "period",
+       "2026-02-01T00:00:00Z",
+       10000
+      ]
+     ],
+     "match": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "link_conflicts": [
+    "CH-L"
+   ],
+   "mrr": {
+    "EUR": [
+     0,
+     0
+    ],
+    "USD": [
+     58666,
+     8
+    ]
+   },
+   "mrr_by_sub": {
+    "S-1": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-2": [
+     16000,
+     0,
+     "USD"
+    ],
+    "S-4": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-5": [
+     8333,
+     4,
+     "USD"
+    ],
+    "S-6": [
+     10000,
+     0,
+     "USD"
+    ]
+   },
+   "refunds": {
+    "RF-1": "ATTACHED",
+    "RF-2": "ATTACHED"
+   },
+   "settlement": {
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-01-16T00:00:00Z|USD": {
+     "charges": 100000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 87000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|EUR": {
+     "charges": 0,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 0,
+     "net": 0,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-01T00:00:00Z|2026-02-01T00:00:00Z|USD": {
+     "charges": 103000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 3000,
+     "net": 90000,
+     "refunds": 10000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-01-16T00:00:00Z|2026-02-16T00:00:00Z|USD": {
+     "charges": 149000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 147500,
+     "refunds": 2000,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|EUR": {
+     "charges": 5000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 0,
+     "fee_reversals": 0,
+     "fees": 200,
+     "net": 4800,
+     "refunds": 0,
+     "reserve_holds": 0,
+     "reserve_releases": 0
+    },
+    "2026-02-01T00:00:00Z|2026-03-01T00:00:00Z|USD": {
+     "charges": 256000,
+     "dispute_reversals": 0,
+     "dispute_withdrawals": 3000,
+     "fee_reversals": 500,
+     "fees": 0,
+     "net": 250500,
+     "refunds": 2000,
+     "reserve_holds": 1000,
+     "reserve_releases": 0
+    }
+   }
+  }
+ }
+}

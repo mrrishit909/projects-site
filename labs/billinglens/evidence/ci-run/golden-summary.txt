@@ -1,0 +1,8 @@
+BillingLens golden summary (synthetic data), commit 2e5ac48fa90e8ab79469e37259dd635f2968acec
+dataset: bl-ref-v1
+file: data/golden/bl-ref-v1/views.json
+bytes: 62810
+sha256: 501d0473df727e9e5661689461ab3c0fc2654bdf356ccc0d31a52afa0fe170eb
+views: 8 (as_of 2026-02-01 and 2026-03-01, each at known_at 2026-02-12, 2026-02-14, 2026-09-01T00:00:00.000002Z, 2026-10-01)
+check: web/tests/unit/golden.test.ts, 5 tests passed in web run 42414089373 (engine output equals the Python reference output and this file, byte for byte)
+reference: tests/reference_calc.py, 46 PASS 0 FAIL in verify run 42414091314

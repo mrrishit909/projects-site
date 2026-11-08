@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BillingLens: CI run summary</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b;background:#fff}table{border-collapse:collapse;width:100%}th,td{border:1px solid #888;padding:.35rem .5rem;text-align:left;vertical-align:top}code,pre{font:14px ui-monospace,monospace}pre{overflow:auto;border:1px solid #888;padding:.6rem}a{color:#0b4ea2}</style></head><body><p><a href="../../">Back to the BillingLens demo</a> | <a href="../ci-run/">CI run</a> | <a href="../golden/">Golden outputs</a> | <a href="../workbook/">Workbook</a> | <a href="../source/">Source</a></p><h1>BillingLens: CI run summary</h1>
+<p>Every run below was started by hand against exactly commit <code>2e5ac48fa90e8ab79469e37259dd635f2968acec</code> on GitHub-hosted runners. The release candidate this page and the demo are built from is <code>c1b123803756a6acb100a1753ab9baaaea710de8</code>; it differs from the tested commit only by documentation, portfolio metadata and the portfolio motion tile (nothing under the application source, SQL, API, CI scripts or tests). The repository is private, so runs are
+listed by id and conclusion, not linked.</p>
+<table><tr><th>Workflow job</th><th>Run id</th><th>Conclusion</th></tr><tr><td>verify-project, job verify (profile full: selftests, reference, SQL, race, API, manifest)</td><td>run 42414091314</td><td>every test step passed; run marked failed only at the artifact upload step (storage quota)</td></tr><tr><td>verify-project, job web (lint, typecheck, unit tests, build)</td><td>run 42414089373</td><td>every test step passed; run marked failed only at the artifact upload step (storage quota)</td></tr><tr><td>e2e (79 browser tests, axe, Lighthouse, six step scripted journey)</td><td>run 42414093214</td><td>every test step passed; run marked failed only at the artifact upload step (storage quota)</td></tr></table>
+<p>The marked-failed runs failed only because the hosting service's artifact storage quota was full when the final upload step ran, after every test step had passed. The result files below are therefore copied from the run logs, not uploaded artifacts.</p>
+<h2>Screenshot and recording runs</h2>
+<table><tr><th>Workflow</th><th>Run id</th><th>Conclusion</th></tr><tr><td>qc-screenshots (screenshots and recordings at three widths)</td><td>run 42414095555</td><td>success</td></tr><tr><td>qc-contact-sheets (frame contact sheets of the recordings)</td><td>run 42414545004</td><td>success</td></tr></table>
+<p>Their output is kept in a private release named <b>billinglens-qc-2e5ac48</b>: PNGs at 1440x900, 768x1024 and 390x844, scroll recordings and frame contact sheets.</p>
+<p>The web bundle served by this demo was built from the release candidate commit with the commit stamped in (<code>VITE_CODE_SHA</code>), so every export names it.</p>
+<h2>Measured results</h2>
+<p>The Lighthouse scores and the result files below come from the private release named <b>BillingLens evidence at RC3 2e5ac48</b>
+(commit <code>2e5ac48 (all result files come from the runs listed above, on this commit)</code>). Lighthouse ran on a local preview server with simulated throttling, not on a deployed page. The "workspace"
+rows measure the same single page as "landing".</p><h2>Lighthouse summary</h2><pre>Lighthouse 13.5.0 on a local preview server (127.0.0.1:4173), simulated throttling, commit 2e5ac48fa90e8ab79469e37259dd635f2968acec, e2e run 42414093214. Synthetic data.
+
+| run | perf | a11y | best-practices | SEO | LCP ms | CLS | TBT ms | form factor | throttling (rtt ms, kbps, cpu x) |
+|---|---|---|---|---|---|---|---|---|---|
+| landing-desktop | 100 | 100 | 96 | 100 | 344 | 0 | 1 | desktop | simulate: 40, 10240, 1 |
+| landing-mobile | 99 | 100 | 96 | 100 | 1408 | 0 | 108 | mobile | simulate: 150, 1638.4, 4 |
+| workspace-desktop | 100 | 100 | 96 | 100 | 341 | 0 | 0 | desktop | simulate: 40, 10240, 1 |
+| workspace-mobile | 99 | 100 | 96 | 100 | 1409 | 0 | 122 | mobile | simulate: 150, 1638.4, 4 |
+
+The workspace rows load the same single page as landing: the app has no workspace route.
+</pre>
+<h2>Files from that release</h2><ul><li><a href="full-result.json">full-result.json</a> (1,847 bytes)</li><li><a href="golden-summary.txt">golden-summary.txt</a> (595 bytes)</li><li><a href="lighthouse-summary.md">lighthouse-summary.md</a> (797 bytes)</li><li><a href="lighthouse-summary.json">lighthouse-summary.json</a> (1,093 bytes)</li></ul><p>All data is synthetic. Release candidate commit <code>c1b123803756a6acb100a1753ab9baaaea710de8</code>; the CI runs executed on commit <code>2e5ac48fa90e8ab79469e37259dd635f2968acec</code>.</p></body></html>
