@@ -27,7 +27,7 @@
       "body": "<p>Every adversarial SQL string shown on the site was pulled programmatically out of the actual pytest files via AST parsing, so the \"corpus\" can never silently drift from what's genuinely tested. 5 of the 56 reproduce the exact fixed bypass; the rest cover writable CTEs, <code>SELECT...INTO</code>, window-function smuggling, multi-statement injection, and more, each judged live by both validator versions.</p>"
     },
     {
-      "title": "Verify everything in a real browser, not just in CI logs",
+      "title": "Verify everything in a real browser as well as in CI logs",
       "body": "<p>19/19 tests (Vitest + Playwright, axe-core: zero serious/critical violations, zero third-party network requests). Independently re-run by the orchestrator against the production build after the build agent reported done, all 15 Playwright specs, including the live-parity and breach-replay checks, reconfirmed passing. Three real bugs were found and fixed during the build itself, including a parser API mismatch that would have broken the AST display.</p>"
     }
   ],

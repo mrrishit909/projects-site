@@ -36,7 +36,7 @@
    "code": "return np.sqrt(np.einsum(\"ij,jk,ik->i\", d, stat[\"icov\"], d))   # distance from the healthy cloud"
   },
   {
-   "title": "A range you can trust, not just a number",
+   "title": "A range you can trust around every number",
    "body": "<p>Three models predict the hours left: a low, a middle and a high estimate, meant to contain the truth 80% of the time. Straight from training they contained it 75.5% of the time on machines they had not seen. A calibration step measures that shortfall on a separate group of machines and widens the range by 5 hours each side, after which it held 80.7%.</p>",
    "code": "conf = np.quantile(np.maximum(lo - yc, yc - hi), 0.8 * (1 + 1 / len(lo)))"
   },

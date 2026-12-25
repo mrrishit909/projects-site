@@ -35,7 +35,7 @@
       "body": "<p>A final slice of each series is sealed before any strategy runs. Parameters are chosen on rolling in-sample windows and checked on the following out-of-sample window; only the surviving configuration is scored once on the holdout. A t-statistic rule on the result decides accept or reject.</p>"
     },
     {
-      "title": "Publish rejections, not just wins",
+      "title": "Publish the rejections as well as the wins",
       "body": "<p>Every experiment is recorded on the <code>state</code> branch with a release record in <code>releases/current.json</code>. Verdicts, sensitivity tables and benchmarks are shown for rejected strategies with the same prominence as accepted ones.</p>"
     },
     {

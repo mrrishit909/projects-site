@@ -125,7 +125,7 @@ def load():
         bad = [t for t in OWN_STYLING for v in text_fields(p) if t in v.lower()]
         assert not bad, f"{f}: text fields can't carry their own styling or scripts ({', '.join(sorted(set(bad)))}); theme.css sets the look"
         if not p["loops"]:
-            print(f"warning: {p['slug']} has no motion tile yet (loop.mp4/loop.webm); every project should get one, see CLAUDE.md")
+            print(f"warning: {p['slug']} has no motion tile yet (loop.mp4/loop.webm); every project should get one")
         p["gh"] = gh.get(GH_ALIAS.get(p["slug"], p["slug"]))
         projects.append(p)
     # newest first; "order" breaks ties / pins

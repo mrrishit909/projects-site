@@ -18,7 +18,7 @@
   "10 unit/API tests, 19 e2e tests"
  ],
  "note": "Built from blueprint 06 of a written build book (Advanced Engineering Build Book, Volume VIII) as one vertical slice, using the five-tool-design-pipeline skill: an Awesome Design file for type/spacing scale (the palette's own lime/red carries the real signage semantics), the Taste/Impeccable checklist, Playwright including a crowd-pixel-sample check, Three.js as the product. <b>Everything is synthetic</b>: the 8 gates, their flow and the operations log come from a deterministic generator; the crowd is a closed-form density field, not an agent-based simulation. Not built: a real navmesh/pathfinding solver, deck.gl/PostGIS, auth.",
- "problem": "<p>The book's rule for this blueprint is that the crowd has to read as a flow field at macro scale and as individuals up close, from the <em>same</em> representation, and an exit closure has to visibly reroute flow, not just flag a status.</p>",
+ "problem": "<p>The book's rule for this blueprint is that the crowd has to read as a flow field at macro scale and as individuals up close, from the <em>same</em> representation, and an exit closure has to visibly reroute flow instead of only flagging a status.</p>",
  "built": "<p>One repository with the whole pipeline.</p><ul><li><b>A scripted asset</b>: <code>model/build.py</code> builds a gate/turnstile prop and a human glyph, exports GLBs, renders a poster.</li><li><b>A domain model</b>: a radial density field (gaussian bumps around each gate, weighted by live flow), and a reroute function that splits a closed gate's full flow evenly across the rest, all pure and unit-tested.</li><li><b>A browser runtime</b> where 320 glyph instances share one draw call; each instance's scale and color come from the same <code>densityAt</code> function the gate table reads, so from a distance it reads as a gradient and up close as individual people appearing and thinning.</li><li><b>An intro</b> that grows the crowd from one person to a packed concourse, rises to the operational view, closes a gate, and hands off through a light mask.</li><li><b>Fallbacks</b>: poster for no WebGL, static keyframes for reduced motion.</li></ul>",
  "steps": [
   {
@@ -26,7 +26,7 @@
    "body": "<p>There is no LOD swap between a 'macro flow-field view' and a 'local individuals view.' The same 320 instances just scale from near-zero to full size based on local density, which is what makes a distant view read as a gradient and a close view read as people, without two separate rendering paths to keep in sync.</p>"
   },
   {
-   "title": "A closure that actually redistributes, not just flags",
+   "title": "A closure that actually redistributes flow",
    "body": "<p>When gate-1 closes, its full capacity is split evenly across the seven open gates in the same density function the 3D crowd reads, so the visual compression near the closed gate and the gate table's flow numbers come from one calculation, not two that could drift apart.</p>",
    "code": "const redistributed = closedGate ? (closedGate.capacityPerMin * level) / open.length : 0;\nreturn gate.capacityPerMin * level + redistributed;"
   },

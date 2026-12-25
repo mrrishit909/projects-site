@@ -23,7 +23,7 @@
  "steps": [
   {
    "title": "Real formulas, not a demo curve",
-   "body": "<p>Reflectance at normal incidence comes out to 4.0%, which is the textbook value for glass (n=1.5) via Schlick's approximation; Malus's law gives exactly 50% transmission at 45 degrees and 0% at 90. These are checked against known physical values in the unit tests, not just asserted against themselves.</p>",
+   "body": "<p>Reflectance at normal incidence comes out to 4.0%, which is the textbook value for glass (n=1.5) via Schlick's approximation; Malus's law gives exactly 50% transmission at 45 degrees and 0% at 90. The unit tests check these against known physical values.</p>",
    "code": "export function malusTransmission(angleDeg: number): number {\n  return Math.cos(rad(angleDeg)) ** 2;\n}"
   },
   {
@@ -36,7 +36,7 @@
   }
  ],
  "results": "<p><b>Dispersion, the fixed spectrum fan</b>:</p><img src=\"shots/dispersion.jpg\" alt=\"LUCENT dispersion stage: a prism splitting a beam into a clearly separated red, gold, cyan and violet fan, spectral spread readout 0.25 degrees.\"><p><b>Reflection, the no-panel layout</b>:</p><img src=\"shots/intro.jpg\" alt=\"LUCENT reflection stage: a cyan beam striking a glass lens on an all-white background, reflectance readout 4.0%, no boxed panels anywhere.\"><p><b>Checks.</b> 14 unit and API tests, 18 Playwright tests including the beam pixel-sample check, clean typecheck.</p><p><b>Performance, SwiftShader (no GPU claim).</b> 7 draw calls, 68 triangles, 565 KB gzipped JS, 1.7 s LCP (the fastest and smallest scene in the volume so far). Median 16.7 ms per frame.</p>",
- "next": "<ul><li>Measure on a physical GPU and a mid-range phone.</li><li>Add a render-target-based refraction pass so the beam visibly bends through the glass material itself, not just as a separate line.</li><li>Apply a documented visual-amplification pattern (amplify pixels, never the number) to any future blueprint with a real-but-tiny effect.</li></ul>",
+ "next": "<ul><li>Measure on a physical GPU and a mid-range phone.</li><li>Add a render-target-based refraction pass so the beam visibly bends inside the glass material itself instead of as a separate line.</li><li>Apply a documented visual-amplification pattern (amplify pixels, never the number) to any future blueprint with a real-but-tiny effect.</li></ul>",
  "date": "2026-10",
  "repo": "https://github.com/mrrishit909/lucent",
  "cover": "cover.jpg",

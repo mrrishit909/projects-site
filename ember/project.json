@@ -32,7 +32,7 @@
   },
   {
    "title": "Suppression as a real discount, not a flag",
-   "body": "<p>Toggling suppression halves risk for any structure outside the current perimeter, applied in the same <code>structureRiskAt</code> function the table and the 3D colors read, so the effect is visible in both places at once, not just a checkbox state.</p>"
+   "body": "<p>Toggling suppression halves risk for any structure outside the current perimeter, applied in the same <code>structureRiskAt</code> function the table and the 3D colors read, so the effect is visible in both places at once instead of living only in a checkbox state.</p>"
   }
  ],
  "results": "<p><b>T+12h, a realistic risk spread</b>:</p><img src=\"shots/t12h.jpg\" alt=\"EMBER risk table at T+12h showing Creekside Residence 14 at 100% risk in red, a gradient of lower-risk structures down to 33%, small colored house instances scattered on a dark terrain.\"><p><b>Checks.</b> 12 unit and API tests, 17 Playwright tests including the terrain pixel-sample check, clean typecheck.</p><p><b>Performance, SwiftShader (no GPU claim).</b> 3 draw calls for the whole scene (terrain, 160 trees, 18 structures), 3,098 triangles, 566 KB gzipped JS. Median 16.7 ms per frame.</p>",

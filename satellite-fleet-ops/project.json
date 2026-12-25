@@ -35,7 +35,7 @@
    "code": "for iv in list(per_st.values()) + list(per_sat.values()):\n    m.AddNoOverlap(iv)"
   },
   {
-   "title": "Safe to fly means power, not just geometry",
+   "title": "Safe to fly means power as well as geometry",
    "body": "<p>A 5 cm/s burn five hours out moves the spacecraft 2.7 km along its orbit and the collision probability falls from 2.8 in ten thousand to nothing. But a 72-minute imaging campaign sits just before the burn, and the battery forecast says 56% at ignition against an 80% rule. Moving the campaign past the approach gives 90%. The scenario shows both curves, and the command queue enforces the rule: a manoeuvre is refused while the payload plan stands.</p>",
    "code": "if soc < world.SOC_BURN:\n    raise Problem(409, \"insufficient_margin\", f\"state of charge at ignition would be {soc:.0%}, below the {world.SOC_BURN:.0%} rule; delay the payload work first\")"
   },
