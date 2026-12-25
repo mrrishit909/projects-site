@@ -1,6 +1,6 @@
 # projects-site
 
-Source for the case-study site published at https://mrrishit909.github.io/projects/.
+Source for the case-study site. The published site at https://mrrishit909.github.io/projects/ (repository `projects`) is an earlier build; this branch holds a redesign that has not been published.
 
 ## Build
 
